@@ -1,0 +1,12 @@
+Roll No,Student Name,Gender,City,Marks
+101,Aarav Sharma,Male,Mumbai,85
+102,Ananya Patel,Female,Ahmedabad,
+103,Rohan Verma,Male,,78
+104,Priya Nair,,Kochi,88
+105,Kabir Singh,Male,Chandigarh,64
+106,Sneha Iyer,Female,Chennai,95
+107,Devansh Gupta,,Jaipur,71
+108,Diya Reddy,Female,Hyderabad,89
+109,Aditya Joshi,Male,Pune,82
+110,,Female,Nagpur,
+,Average Marks,,,83.4
